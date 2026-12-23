@@ -17,7 +17,7 @@ section{padding:4rem 0;border-top:1px solid #d8b4fe33}
 .btn{display:inline-block;margin:.5rem .5rem 0 0;padding:.75rem 1.4rem;border:2px solid var(--banane);border-radius:99px;background:var(--banane);color:var(--nuit);font:600 1rem Figtree,sans-serif;text-decoration:none;cursor:pointer}
 .alt{background:none;color:var(--banane)}
 :focus-visible{outline:3px solid var(--blanc);outline-offset:3px}
-.jeu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:2rem;align-items:center}
+.jeu{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center}
 .video{position:relative}
 video{display:block;width:100%;border-radius:20px;border:3px solid var(--violet)}
 .video button{position:absolute;right:.8rem;bottom:.8rem}
@@ -40,3 +40,5 @@ figure p{margin:.4rem 0 0;font-size:.98rem}
 .points p{margin:.4rem 0 0;color:var(--lilas)}
 .vedette{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:2.5rem;align-items:center}
 .vedette .points{grid-template-columns:1fr;margin:0}
+model-viewer{display:block;width:100%;height:auto;aspect-ratio:1;background:radial-gradient(circle at 50% 80%,#e6d9ff,transparent 45%),linear-gradient(#c8ccff,#9aacff);border:6px solid var(--violet);border-radius:14px;cursor:grab}
+.video{width:min(720px,100%);margin:auto}
