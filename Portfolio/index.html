@@ -8,6 +8,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="back.js" defer></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
 </head>
 <body>
   <nav>
@@ -32,7 +33,7 @@
         <p>Pour ce projet, j’ai voulu recréer de mes mains un jeu rétro classique et simple en utilisant les bases de Python et de Tkinter. J’ai donc appris à créer des compteurs, mais aussi des boutons et un système de déplacements et de collisions.</p>
       </div>
       <div class="video">
-        <video src="Monkeyvid.Mp4" autoplay loop muted playsinline></video>
+        <video src="Monkeyvid.mp4" autoplay loop muted playsinline></video>
         <button type="button" id="pause">Pause</button>
       </div>
     </section>
@@ -41,7 +42,8 @@
       <h2>Flow</h2>
       <div class="duo">
         <figure><img src="flow1.png" alt="Logo Flow" loading="lazy"><figcaption>En 2D, sur Affinity</figcaption></figure>
-        <figure><img src="Logo3D.png" alt="Logo Flow en 3D" loading="lazy"><figcaption>En 3D, sur Blender</figcaption></figure>
+        <figure><model-viewer src="flow.glb" environment-image="neutral" exposure="1.7" poster="Logo3D.png" alt="Logo Flow en 3D" camera-controls auto-rotate touch-action="pan-y">
+        </model-viewer><figcaption>En 3D, sur Blender. Faites-le tourner.</figcaption></figure>
       </div>
       <div class="points">
           <div><h3>L’idée</h3><p>Créer une marque sous le pseudonyme que j’utilise beaucoup, « Flow ». Je voulais à la base que ce soit une marque de vêtements.</p></div>
