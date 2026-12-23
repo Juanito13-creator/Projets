@@ -1,80 +1,78 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Portfolio - Juan 2026</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juan, portfolio 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="back.js" defer></script>
 </head>
 <body>
-    <style>
-     body{
-    background-image: url(vback.jpg);
-    background-size: cover;
-    background-position: center;
-  }
-    </style>
-    <center>
-    <header>
-        
-        <h1>MON PORTFOLIO</h1>
-        <p>J U A N - 2 0 2 6</p>
-        
-    </header>
-    </center>
-    <section id="about">
-        <h2>Qui suis-je ?</h2>
-        <p>Salut, moi c'est Juan étudiant en BUT MMI, je vous présente mon portfolio mettant en avant mes réalisations et compétences.</p>
+  <nav>
+    <a class="logo" href="#top">Juan</a>
+    <a href="#jeu">Jeu</a>
+    <a href="#flow">Flow</a>
+    <a href="#design">Design</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header id="top">
+    <h1>Juan<br>Portfolio 2026</h1>
+    <p>Étudiant en BUT MMI. Je crée des affiches, des objets 3D et un petit jeu avec un singe.</p>
+    <a class="btn" href="#jeu">Voir mes projets</a>
+  </header>
+
+  <main>
+    <section id="jeu" class="jeu">
+      <div>
+        <h2>Monkey Drop</h2>
+        <p>Un mini-jeu développé en Python : attrapez les bananes avec un singe. Ramassez-en le plus possible, chaque banane ratée vous rapproche de la perte de vos vies.</p>
+        <p>Pour ce projet, j’ai voulu recréer de mes mains un jeu rétro classique et simple en utilisant les bases de Python et de Tkinter. J’ai donc appris à créer des compteurs, mais aussi des boutons et un système de déplacements et de collisions.</p>
+      </div>
+      <div class="video">
+        <video src="Monkeyvid.Mp4" autoplay loop muted playsinline></video>
+        <button type="button" id="pause">Pause</button>
+      </div>
     </section>
 
-    <section id="Mini-jeu">
-        <h2>Mon Mini-Jeu</h2>
-        <div class="card">
-            <p>Monkey Drop</p>
-            <span class="des">Un mini-jeu développé en Python où vous devez attraper des bananes avec un singe. Le but est de collecter le plus de bananes possible sans les laisser tomber à moins de perdre vos vies.</span>
-            <video src="Monkeyvid.Mp4" autoplay loop muted playsinline style="width: 100%; border-radius: 8px;"></video>
-        </div>
-
-    </section>
-
-    <section id="projets-design">
-        <h2>Mes projets design</h2>
-        <span class="des">Voici une sélection de mes créations graphiques et design réalisées sur Affinity.</span>
-        <div class="fulldesign">
-         <div class="card">
-             <p>Affiche Deezer</p>
-             <img src="DEEZER.png" alt="Affiche2" style="width: 60%; border-radius: 8px;">
-         </div>
-         <div class="card">
-             <p>Affiche Josman</p>
-             <img src="JOSMAN.png" alt="Affiche1" style="width: 60%; border-radius: 8px;">
-         </div>
-         <div class="card">
-             <p>Logo-flow</p>
-             <img src="flow1.png" alt="Logo-flow" style="width: 50%; border-radius: 8px;">
+    <section id="flow">
+      <h2>Flow</h2>
+      <div class="duo">
+        <figure><img src="flow1.png" alt="Logo Flow" loading="lazy"><figcaption>En 2D, sur Affinity</figcaption></figure>
+        <figure><img src="Logo3D.png" alt="Logo Flow en 3D" loading="lazy"><figcaption>En 3D, sur Blender</figcaption></figure>
+      </div>
+      <div class="points">
+          <div><h3>L’idée</h3><p>Créer une marque sous le pseudonyme que j’utilise beaucoup, « Flow ». Je voulais à la base que ce soit une marque de vêtements.</p></div>
+          <div><h3>La réalisation</h3><p>D’abord en 2D sur Affinity, puis en 3D sur Blender. Le plus dur reste la construction, pour trouver la DA exacte que j’avais en tête.</p></div>
+          <div><h3>Ce que j’ai appris</h3><p>À manier des vecteurs et des effets, et à les retranscrire en 3D.</p></div>
         </div>
     </section>
-     <section id="projets3D">
-        <h2>Mes projets 3D</h2>
-         <span class="des">Ici je vous présente quelques uns de mes travaux 3D réalisés avec Blender.</span>
-        <div class="fulldesign">
-        <div class="fulldesign">
-         <div class="card">
-             <p>Donut 3D</p>
-             <img src="thirdlookdonut.png" alt="Donut 3D" style="width: 100%; border-radius: 8px;">
-         </div>
-         <div class="card">
-             <p>Logo "Flow" 3D</p>
-             <img src="Logo3D.png" alt="Affiche1" style="width: 100%; border-radius: 8px;">
-         </div>
+
+    <section id="design">
+      <h2>Affiche Deezer</h2>
+      <div class="vedette">
+        <figure><img src="DEEZER.png" alt="Affiche Deezer" loading="lazy"></figure>
+        <div class="points">
+          <div><h3>L’idée</h3><p>Une affiche publicitaire qui crée un contraste d’atmosphère entre le paysage et l’utilisateur.</p></div>
+          <div><h3>La réalisation</h3><p>Les effets et les calques sur Affinity. Le plus compliqué : gérer le contraste pour garder une atmosphère « calme » tout en restant intéressante pour une pub.</p></div>
+          <div><h3>Ce que j’ai appris</h3><p>Comment fonctionnent les calques.</p></div>
         </div>
+      </div>
     </section>
 
     <section id="contact">
-        <h2>Contactez-moi</h2>
-        <a href="mailto:ortizgonzalezjuan91@gmail.com">Envoyez-moi un mail</a>
+      <h2>Contactez-moi</h2>
+      <a class="btn" href="mailto:ortizgonzalezjuan91@gmail.com">Envoyer un mail</a>
+      <a class="btn alt" href="https://github.com/Juanito13-creator" target="_blank" rel="noopener">Mon GitHub</a>
+      <button type="button" class="btn alt" id="copier" data-mail="ortizgonzalezjuan91@gmail.com">Copier l’adresse</button>
     </section>
+  </main>
 
-    <script src="script.js"></script>
+  <dialog id="zoom" aria-label="Image agrandie">
+    <img alt="">
+    <form method="dialog"><button>Fermer</button></form>
+  </dialog>
 </body>
 </html>
