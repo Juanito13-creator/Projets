@@ -8,41 +8,30 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="back.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="chambre.js" defer></script>
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
 </head>
 <body>
   <nav>
     <a class="logo" href="#top">Juan</a>
-    <a href="#jeu">Jeu</a>
     <a href="#flow">Flow</a>
-    <a href="#design">Design</a>
+    <a href="#design">Design et Code</a>
     <a href="#contact">Contact</a>
   </nav>
 
   <header id="top">
     <h1>Juan<br>Portfolio 2026</h1>
-    <p>Étudiant en BUT MMI. Je crée des affiches, des objets 3D et un petit jeu avec un singe.</p>
-    <a class="btn" href="#jeu">Voir mes projets</a>
+    <p>Étudiant en BUT MMI. Je crée toutes sortes de projets créatifs liés au design et au développement.</p>
+    <a class="btn" href="#flow">Voir mes projets</a>
   </header>
 
   <main>
-    <section id="jeu" class="jeu">
-      <div>
-        <h2>Monkey Drop</h2>
-        <p>Un mini-jeu développé en Python : attrapez les bananes avec un singe. Ramassez-en le plus possible, chaque banane ratée vous rapproche de la perte de vos vies.</p>
-        <p>Pour ce projet, j’ai voulu recréer de mes mains un jeu rétro classique et simple en utilisant les bases de Python et de Tkinter. J’ai donc appris à créer des compteurs, mais aussi des boutons et un système de déplacements et de collisions.</p>
-      </div>
-      <div class="video">
-        <video src="Monkeyvid.mp4" autoplay loop muted playsinline></video>
-        <button type="button" id="pause">Pause</button>
-      </div>
-    </section>
-
     <section id="flow">
       <h2>Flow</h2>
       <div class="duo">
         <figure><img src="flow1.png" alt="Logo Flow" loading="lazy"><figcaption>En 2D, sur Affinity</figcaption></figure>
-        <figure><model-viewer src="flow.glb" environment-image="neutral" exposure="1.7" poster="Logo3D.png" alt="Logo Flow en 3D" camera-controls auto-rotate touch-action="pan-y">
+        <figure><model-viewer src="flow.glb" environment-image="neutral" exposure="0.7" tone-mapping="neutral" shadow-intensity="1" shadow-softness="0.8" poster="Logo3D.png" alt="Logo Flow en 3D" camera-controls auto-rotate touch-action="pan-y">
         </model-viewer><figcaption>En 3D, sur Blender. Faites-le tourner.</figcaption></figure>
       </div>
       <div class="points">
@@ -50,10 +39,14 @@
           <div><h3>La réalisation</h3><p>D’abord en 2D sur Affinity, puis en 3D sur Blender. Le plus dur reste la construction, pour trouver la DA exacte que j’avais en tête.</p></div>
           <div><h3>Ce que j’ai appris</h3><p>À manier des vecteurs et des effets, et à les retranscrire en 3D.</p></div>
         </div>
+      <figure class="piece"><div id="chambre"></div><figcaption>La chambre Flow. Glissez pour tourner, Ctrl + molette ou pincement pour zoomer.</figcaption></figure>
+      <figure class="animation"><video src="chambre_flow.mp4" controls muted loop playsinline preload="metadata"></video><figcaption>Voici une animation explorant l’environnement créé pour mon logo.</figcaption></figure>
     </section>
 
     <section id="design">
-      <h2>Affiche Deezer</h2>
+      <h2>Design et Code</h2>
+    <div class="projet">
+      <h3 class="projet-titre">Affiche Deezer</h3>
       <div class="vedette">
         <figure><img src="DEEZER.png" alt="Affiche Deezer" loading="lazy"></figure>
         <div class="points">
@@ -62,6 +55,19 @@
           <div><h3>Ce que j’ai appris</h3><p>Comment fonctionnent les calques.</p></div>
         </div>
       </div>
+    </div>
+
+    <div id="jeu" class="jeu projet">
+      <div>
+        <h3 class="projet-titre">Monkey Drop</h3>
+        <p>Un mini-jeu développé en Python : attrapez les bananes avec un singe. Ramassez-en le plus possible, chaque banane ratée vous rapproche de la perte de vos vies.</p>
+        <p>Pour ce projet, j’ai voulu recréer de mes mains un jeu rétro classique et simple en utilisant les bases de Python et de Tkinter. J’ai donc appris à créer des compteurs, mais aussi des boutons et un système de déplacements et de collisions.</p>
+      </div>
+      <div class="video">
+        <video src="Monkeyvid.mp4" autoplay loop muted playsinline></video>
+        <button type="button" id="pause">Pause</button>
+      </div>
+    </div>
     </section>
 
     <section id="contact">
