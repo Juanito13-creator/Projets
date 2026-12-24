@@ -35,6 +35,31 @@ document.querySelectorAll('figure img').forEach(image => {
 zoom.addEventListener('click', e => { if (e.target === zoom) zoom.close(); });
 
 
+const video = document.querySelector('.jeu video');
+const bouton = document.querySelector('#pause');
+bouton.addEventListener('click', () => video.paused ? video.play() : video.pause());
+video.addEventListener('play', () => bouton.textContent = 'Pause');
+video.addEventListener('pause', () => bouton.textContent = 'Lecture');
+
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  video.autoplay = false;
+  video.pause();
+  bouton.textContent = 'Lecture';
+}
+
+
+const copier = document.querySelector('#copier');
+copier.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(copier.dataset.mail);
+    copier.textContent = 'Adresse copiée';
+  } catch {
+    copier.textContent = copier.dataset.mail; 
+  }
+});
+zoom.addEventListener('click', e => { if (e.target === zoom) zoom.close(); });
+
+
 const video = document.querySelector('video');
 const bouton = document.querySelector('#pause');
 bouton.addEventListener('click', () => video.paused ? video.play() : video.pause());
